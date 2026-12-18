@@ -1,6 +1,6 @@
 # IKAPI Jawa Barat — Modul 12 Tugas Akhir
 
-Satu repo berisi `backend/` (Laravel 12 + Sanctum) dan `mobile/` (Flutter + Cubit). Domain penerbit–buku mengacu pada prototipe IKAPI Jabar sebagai referensi UI/UX dan domain.
+Satu repo berisi `backend/` (Laravel 13 + Sanctum) dan `mobile/` (Flutter + Cubit). Domain penerbit–buku mengacu pada prototipe IKAPI Jabar sebagai referensi UI/UX dan domain.
 
 ## Menjalankan backend
 
