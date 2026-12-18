@@ -10,6 +10,7 @@ import '../cubits/publisher_cubit.dart';
 import '../cubits/theme_cubit.dart';
 import '../data/local_db.dart';
 import '../models/book.dart';
+import '../services/api_service.dart';
 import 'auth_page.dart';
 import 'book_detail_page.dart';
 import 'book_form_page.dart';
@@ -17,7 +18,8 @@ import 'loans_page.dart';
 import 'publishers_page.dart';
 
 class HomePage extends StatefulWidget {
-  const HomePage({super.key, required this.db});
+  const HomePage({super.key, required this.api, required this.db});
+  final ApiService api;
   final LocalDb? db;
   @override
   State<HomePage> createState() => _HomePageState();
@@ -116,7 +118,7 @@ class _HomePageState extends State<HomePage> {
                   onOpen: (book) => Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (_) => BookDetailPage(book: book),
+                      builder: (_) => BookDetailPage(book: book, api: widget.api),
                     ),
                   ),
                 ),
